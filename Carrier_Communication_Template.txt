@@ -1,0 +1,38 @@
+TO: [Carrier operations contact]
+CC: [Internal logistics lead / customs coordinator]
+SUBJECT: Status enquiry / escalation – Consignment 0492 – [AWB / booking reference]
+
+Dear Carrier Operations Team,
+
+We are requesting an update on the status and expected delivery of the shipment identified below.
+
+Shipment details
+• Consignment reference: 0492
+• Air waybill number: [Insert verified AWB number]
+• Carrier: [Insert verified carrier name]
+• Origin: Dublin International Airport
+• Destination: [Insert destination]
+• Goods: High-precision electronic components
+• Planned departure / arrival: [Insert confirmed dates and times]
+• Current tracking status: [Insert latest timestamped status]
+
+Please confirm:
+1. Current physical location and latest scan event, including date and time with time zone.
+2. Departure, arrival and handover milestones completed or outstanding.
+3. Any delay, exception, customs hold or documentation issue affecting the shipment.
+4. Revised estimated arrival and delivery time.
+5. Whether the shipment weight, piece count and shipment identifiers match the carrier manifest and master waybill.
+6. Any action or corrected documentation required from our team.
+
+Please provide supporting tracking evidence and confirm the next update time. If the shipment is approaching or has exceeded the agreed service threshold, please escalate to your operations supervisor and advise the recovery plan.
+
+For audit purposes, please respond in writing and retain the relevant electronic timestamps and reference numbers.
+
+Kind regards,
+[Your name]
+Logistics Coordination Team
+[Organisation]
+[Contact details]
+
+INTERNAL DRAFTING NOTE – DO NOT SEND WITHOUT AUTHORISATION
+The supplied waybill PDF names Consignment 0492 but does not expose an AWB number or carrier identity in its extracted content. The dispatch log separately names Celtic Sea Freight and references C-99201-IE, M-4421 and batch 8829-B. Do not combine these references or address the message to a named carrier until the consignment-to-carrier link has been independently verified.
