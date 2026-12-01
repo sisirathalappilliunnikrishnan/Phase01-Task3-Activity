@@ -1,0 +1,121 @@
+<mxfile host="app.diagrams.net" agent="ChatGPT">
+  <diagram id="routing-logic" name="Routing Logic">
+    <mxGraphModel dx="1481" dy="817" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="1654" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=20;fontStyle=1;" value="DELIVERY EXCEPTION ROUTING LOGIC&lt;br&gt;&lt;font style=&#39;font-size:13px;font-weight:normal&#39;&gt;Task 3 Activity 3 — Proposed decision workflow&lt;/font&gt;" vertex="1">
+          <mxGeometry height="55" width="650" x="210" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="start" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;spacing=8;" value="START&lt;br&gt;Import Delivery Exception Analysis CSV&lt;br&gt;&lt;b&gt;55,000 records&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="340" x="365" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="validate" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;spacing=8;" value="1. VALIDATE INCIDENT&lt;br&gt;Check incident date/time, coordinates, severity and exception details" vertex="1">
+          <mxGeometry height="75" width="420" x="325" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="window" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;spacing=8;" value="2. DELIVERY WINDOW?&lt;br&gt;Incident between 08:00 and 18:00?" vertex="1">
+          <mxGeometry height="110" width="260" x="405" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="priority" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;spacing=8;" value="Prioritise for delivery-window monitoring" vertex="1">
+          <mxGeometry height="65" width="270" x="60" y="485" as="geometry" />
+        </mxCell>
+        <mxCell id="general" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=12;spacing=8;" value="Retain for general monitoring" vertex="1">
+          <mxGeometry height="65" width="270" x="740" y="485" as="geometry" />
+        </mxCell>
+        <mxCell id="severity" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;spacing=8;" value="3. ASSESS SEVERITY&lt;br&gt;Is the incident High or Critical?" vertex="1">
+          <mxGeometry height="110" width="260" x="405" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="critical" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;spacing=8;" value="CRITICAL&lt;br&gt;Immediate dispatch escalation" vertex="1">
+          <mxGeometry height="70" width="270" x="60" y="765" as="geometry" />
+        </mxCell>
+        <mxCell id="standard" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=12;spacing=8;" value="OTHER SEVERITY&lt;br&gt;Continue routine exception handling" vertex="1">
+          <mxGeometry height="70" width="300" x="690" y="765" as="geometry" />
+        </mxCell>
+        <mxCell id="classify" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;spacing=8;" value="4. CLASSIFY EXCEPTION&lt;br&gt;Traffic • Fuel • Driver • Weather • Vehicle • GPS • Temperature • Safety" vertex="1">
+          <mxGeometry height="80" width="420" x="325" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="safeguard" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;spacing=8;" value="5. ROUTING SAFEGUARD CHECK&lt;br&gt;Restricted zones • Vehicle weight limits • Road/weather conditions&lt;br&gt;Customs • Incoterms • Border and ferry constraints" vertex="1">
+          <mxGeometry height="100" width="460" x="305" y="1015" as="geometry" />
+        </mxCell>
+        <mxCell id="safe" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;spacing=8;" value="6. SAFE ALTERNATIVE AVAILABLE?" vertex="1">
+          <mxGeometry height="110" width="260" x="405" y="1160" as="geometry" />
+        </mxCell>
+        <mxCell id="alternative" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;spacing=8;" value="Review alternative route using local OpenStreetMap road data&lt;br&gt;&lt;i&gt;Subject to operational validation&lt;/i&gt;" vertex="1">
+          <mxGeometry height="90" width="330" x="45" y="1330" as="geometry" />
+        </mxCell>
+        <mxCell id="hold" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;spacing=8;" value="Hold dispatch and escalate for manual review&lt;br&gt;Do not use an unsafe or non-compliant route" vertex="1">
+          <mxGeometry height="90" width="350" x="690" y="1330" as="geometry" />
+        </mxCell>
+        <mxCell id="dispatch" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;spacing=8;" value="7. AUTHORISE DISPATCH&lt;br&gt;Confirm compliance and communicate instructions to driver" vertex="1">
+          <mxGeometry height="75" width="420" x="325" y="1470" as="geometry" />
+        </mxCell>
+        <mxCell id="monitor" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;spacing=8;" value="8. MONITOR AND LOG&lt;br&gt;Track delivery, delays, fuel anomalies and incident resolution" vertex="1">
+          <mxGeometry height="75" width="420" x="325" y="1585" as="geometry" />
+        </mxCell>
+        <mxCell id="end" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;spacing=8;" value="END&lt;br&gt;Record outcome; include unresolved exceptions in daily review" vertex="1">
+          <mxGeometry height="70" width="420" x="325" y="1695" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="start" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=11;" target="validate" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="validate" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=11;" target="window" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="priority" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=11;" target="severity" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="general" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=11;" target="severity" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="high" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=11;" target="classify" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="classify" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=11;" target="safeguard" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="safeguard" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=11;" target="safe" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="alternative" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=11;" target="dispatch" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="dispatch" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=11;" target="monitor" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="monitor" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=11;" target="end" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="window" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=11;" target="priority" value="YES">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="window" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=11;" target="general" value="NO">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="severity" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=11;" target="critical" value="CRITICAL">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" edge="1" parent="1" source="severity" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=11;" target="high" value="HIGH">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" edge="1" parent="1" source="severity" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=11;" target="standard" value="OTHER">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" edge="1" parent="1" source="safe" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=11;" target="alternative" value="YES">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" edge="1" parent="1" source="safe" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=11;" target="hold" value="NO">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GrTRAQw4OHoEtjh7EX_O-1" edge="1" parent="1" source="severity" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;fontSize=11;" target="high" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="535" y="710" as="sourcePoint" />
+            <mxPoint x="535" y="890" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="high" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;spacing=8;" value="HIGH&lt;br&gt;Priority operational review" vertex="1">
+          <mxGeometry height="70" width="270" x="400" y="765" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

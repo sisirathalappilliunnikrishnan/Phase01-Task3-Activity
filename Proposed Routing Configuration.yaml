@@ -1,0 +1,100 @@
+version: '2.0'
+metadata:
+  configuration_id: IRL-UK-DIST-2024-Q3
+  region_scope: Republic of Ireland to United Kingdom
+  compliance_standard: Incoterms 2020
+  last_audit_date: 2024-05-12
+  configuration_status: Proposed - pending operational validation
+  proposal_notes:
+  - Recommendations are based on analysis of 55000 delivery exception records.
+  - Monitoring window is 08:00 to 18:00.
+  - Existing border and ferry buffers are retained pending further validation.
+  - Dispatch zone patterns require operational verification before automatic rerouting.
+logistics_parameters:
+  transit_constraints:
+    dap_delivery_at_place_threshold_hours: 48
+    dpu_delivery_at_place_unloaded_priority: high
+    max_border_clearance_buffer_minutes: 180
+    ferry_crossing_tolerance_buffer_percent: 15
+routing_logic:
+  optimization_engine:
+    primary_objective: minimize_carbon_footprint
+    secondary_objective: fuel_cost_reduction
+    weight_limits_kg:
+      hgv_standard: 44000
+      urban_delivery_van: 3500
+    geographic_fencing:
+      restricted_zones:
+      - Dublin_Port_Peak_Congestion
+      - M50_Peak_Hours
+      - London_LEZ
+      preferred_transit_hubs:
+      - Rosslare
+      - Dublin
+      - Holyhead
+      - Liverpool
+  incident_aware_dispatch:
+    monitoring_window:
+      start_hour: 8
+      end_hour: 18
+    priority_escalation:
+      high_severity: priority_review
+      critical_severity: immediate_dispatch_escalation
+    incident_categories_requiring_attention:
+    - Traffic Congestion
+    - Fuel Shortage
+    - Driver Shortage
+    - Temperature Excursion
+    - Vehicle Breakdown
+    - Severe Weather
+    - GPS Failure
+    - Unsafe Delivery Zone
+    dispatch_zone_monitoring:
+    - Dublin North
+    - Dublin South
+    - Wexford Coast
+    - Letterkenny North
+    - Naas Kildare
+    routing_safeguards:
+    - validate_vehicle_weight_limits_before_dispatch
+    - respect_all_restricted_geographic_zones
+    - verify_road_and_weather_conditions_before_rerouting
+    - escalate_unsafe_delivery_conditions
+    - preserve_customs_and_incoterm_compliance
+software_toolchain_integration:
+  spatial_analysis: QGIS
+  data_manipulation: Pandas
+  database_interface: DBeaver Community Edition
+  documentation_suites: LibreOffice Suite
+  mapping_and_telemetry: OpenStreetMap
+  visual_workflow_mapping: Draw.io
+  asset_imaging_processing: GIMP
+  vector_graphics: Inkscape
+  media_verification: VLC Media Player
+  secure_messaging: Signal
+  communication_client: Thunderbird
+monitoring_and_logs:
+  log_aggregation_policy:
+    retention_days: 90
+    error_severity_threshold: warning
+    health_check_interval_seconds: 300
+    alerting_mechanism: local_secure_messaging_relay
+  incident_monitoring:
+    delivery_window_monitoring: true
+    high_critical_incident_escalation: true
+    route_exception_review: daily
+    fuel_anomaly_monitoring: true
+    temperature_excursion_monitoring: true
+operational_rules:
+  driver_conduct:
+  - maintain_accurate_digital_tachograph_entries
+  - report_all_delayed_ferry_departures_via_central_node
+  - utilize_local_mapping_data_for_last_mile_navigation
+  compliance_validation:
+    customs_declaration_sequence_check: true
+    verify_incoterm_documentation_before_dispatch: true
+    validate_consignment_against_invoice_manifest: true
+maintenance_schedules:
+  infrastructure_sync_frequency: daily
+  database_consistency_check: weekly
+  geo_fence_update_interval: monthly
